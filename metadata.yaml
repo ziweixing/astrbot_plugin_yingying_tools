@@ -1,0 +1,7 @@
+name: astrbot_plugin_yingying_tools
+display_name: 盈盈工具
+desc: 为盈盈提供独立的笔记、订阅与定时委托。
+version: v0.1.0
+author: Local
+repo: https://github.com/ziweixing/astrbot_plugin_yingying_tools
+astrbot_version: ">=4.22.0"
